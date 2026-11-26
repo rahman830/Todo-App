@@ -19,5 +19,5 @@ from django.urls import path, include
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('',include('todoapp.urls'), namepace='todo'), 
+    path('', include('todo.urls', namespace='todo')),
 ]
